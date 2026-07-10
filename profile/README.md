@@ -9,6 +9,7 @@ Simulation, modeling, and optimization projects for warehouse operations, logist
 | Project | Description |
 |---------|-------------|
 | [WOSO](https://github.com/Daksh1308-Supply-Chain/WOSO) | Warehouse Operations Simulation using SimPy discrete-event modeling |
+| [SmartRoute-Optimizer](https://github.com/Daksh1308-Supply-Chain/SmartRoute-Optimizer) | A vehicle routing problem (VRP) solver with an interactive web UI, powered by Google OR-Tools, OSRM routing, and Folium maps. |
 
 ---
 
